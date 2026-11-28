@@ -585,9 +585,12 @@
       .prompt-line { color: #333 !important; }
       a { color: #06c !important; text-decoration: underline !important; }
     }
-  </style>
+  .portfolio-links { position: fixed; top: .4rem; right: .6rem; z-index: 99999; display: flex; gap: 1rem; padding: .25rem .55rem; background: var(--bg); font: 14px monospace; }
+.portfolio-links a { color: var(--accent); }
+</style>
 </head>
 <body>
+  <nav class="portfolio-links" aria-label="Portfolio shortcuts"><a href="https://github.com/rochaOps#featured-projects">Projects</a><a href="boring_resume.html">Résumé</a></nav>
   <div id="boot-screen">
     <div id="boot-content"></div>
     <div id="boot-skip-hint">press <kbd>Enter</kbd> · <kbd>Esc</kbd> · <kbd>s</kbd> to skip</div>
@@ -993,7 +996,7 @@ what these years actually were
 
 started: 2022-Q2
 location: komaki, japan
-github: github.com/rochaOps/homelab
+github: github.com/rochaOps/proxmox-iac-pipeline
 
 ## what it is
 
@@ -1254,7 +1257,7 @@ volumes:
 status:    ● running · 847 days uptime
 period:    2022 — present
 location:  komaki, japan
-repo:      github.com/rochaOps/homelab
+repo:      github.com/rochaOps/proxmox-iac-pipeline
 
 The headline project. See homelab/README.md for full details.
 
