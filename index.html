@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>rochaOS — Luis Rocha · Cloud Infrastructure Engineer</title>
-  <meta name="description" content="Interactive terminal portfolio of Luis Rocha — Infrastructure & Automation Engineer based in Komaki, Japan. AWS SAA-C03 in progress. Open to remote roles and EU relocation." />
+  <meta name="description" content="Interactive terminal portfolio of Luis Rocha — Infrastructure & Automation Engineer based in Komaki, Japan. AWS Solutions Architect Associate and Terraform Associate certified. Open to remote roles and EU relocation." />
   <meta name="theme-color" content="#0c0a0d" />
   <meta name="color-scheme" content="dark" />
 
   <!-- Open Graph -->
   <meta property="og:title" content="rochaOS — Luis Rocha" />
-  <meta property="og:description" content="Infrastructure & Automation Engineer · 17 years technical · AWS SAA-C03 in progress · Komaki, Japan · open to EU/remote" />
+  <meta property="og:description" content="Infrastructure & Automation Engineer · 17 years technical · AWS Solutions Architect Associate and Terraform Associate certified · Komaki, Japan · open to EU/remote" />
   <meta property="og:type" content="website" />
 
   <!-- Inline SVG favicon: terminal prompt style -->
@@ -746,8 +746,8 @@ infrastructure & automation engineer
 6+ years sysadmin background · brazilian
 based in komaki, aichi, japan since march 2020
 
-aws saa-c03 — in progress (60%)
-                [studying — not yet certified]
+AWS Certified Solutions Architect – Associate (SAA-C03)
+HashiCorp Certified: Terraform Associate (004)
 
 electrical engineering degree (unip, são paulo, 2018)
 technical diploma in industrial automation (senai, 2011)
@@ -819,7 +819,7 @@ post-pandemic and kept my technical edge through homelab work.
             production operator · avance corp
   2022 ──── started current homelab (opnsense + docker)
   2024 ──── promoted to production team leader · brexa
-  2026 ──── aws SAA-C03 studying (60%)
+  2026 ──── AWS Solutions Architect Associate and Terraform Associate certified
             agente-ligação project (ai phone calls in japanese)
             ── pivoting back to cloud/infra full-time ──
 
@@ -968,8 +968,7 @@ what I would do differently in 2026
 [2025]        intensive AWS study · saa-c03 prep
               built AWS labs in side time
 
-[2026]        AWS SAA-C03 · in progress (60% complete)
-              [studying — exam not yet taken]
+[2026]        AWS Solutions Architect Associate and Terraform Associate certified
 
 [2026-Q1]     agente-ligação project launched
               fastapi + whisper STT + LLM + voicevox TTS
@@ -1381,7 +1380,7 @@ what made it efficient
 `{
   "cloud": {
     "provider": "AWS",
-    "certified": ["SAA-C03 (in progress)"],
+    "certified": ["AWS Certified Solutions Architect – Associate (SAA-C03)", "HashiCorp Certified: Terraform Associate (004)"],
     "compute": ["EC2", "Lambda", "Auto Scaling"],
     "storage": ["S3", "EBS", "EFS", "Glacier"],
     "networking": ["VPC", "Route 53", "Security Groups", "ELB"],
@@ -1442,9 +1441,11 @@ what made it efficient
 `certifications
 ═══════════════════════════════════════════════════════
 
-[○] AWS Solutions Architect — Associate · SAA-C03
-    In Progress · 60% complete · Amazon Web Services
-    [exam not yet taken]
+[✓] AWS Certified Solutions Architect – Associate (SAA-C03)
+    Amazon Web Services
+
+[✓] HashiCorp Certified: Terraform Associate (004)
+    HashiCorp · October 2026
 
 courses (no certification exam)
 ──────────────────────────────────────────
@@ -1940,7 +1941,7 @@ END:VCARD
     appendHTML('  <span class="out-exec">infrastructure &amp; automation engineer</span>');
     appendHTML('  <span class="out-dim">6+ years sysadmin · brazilian · komaki, japan since 2020</span>');
     appendBlank();
-    field('certified',  'AWS SAA-C03 in progress (60%)', 'out-dim');
+    field('certified',  'AWS Solutions Architect Associate and Terraform Associate certified', 'out-dim');
     field('education',  'B.Eng. Electrical Engineering (UNIP, 2018)');
     field('languages',  'pt native · en B2 · ja working');
     field('current',    'Production Team Leader · Brexa (Komaki, JP)');
@@ -1967,13 +1968,12 @@ END:VCARD
     appendHTML('  <span class="out-file">Track record of designing, automating, operating production environments.</span>');
     appendHTML('  <span class="out-file">Delivered hybrid cloud projects connecting on-prem to AWS end-to-end.</span>');
     appendHTML('  <span class="out-file">Currently operating advanced self-hosted homelab equivalent to small business.</span>');
-    appendHTML('  <span class="out-file">AWS SAA-C03 in progress. Bilingual PT/EN. Working JP.</span>');
+    appendHTML('  <span class="out-file">AWS Solutions Architect Associate and Terraform Associate certified. Bilingual PT/EN. Working JP.</span>');
 
     section('EXPERIENCE');
     appendHTML('  <span class="out-exec">Production Team Leader</span>  <span class="out-dim">· Brexa · Komaki, JP · 2024–present</span>');
     bullet('Multilingual team across alternating shifts · incident discipline');
     bullet('Maintained homelab + cloud projects in parallel');
-    bullet('Studying AWS SAA-C03 (60% complete, exam pending)');
     appendBlank();
     appendHTML('  <span class="out-exec">Production Operator</span>  <span class="out-dim">· Avance Corp · Komaki, JP · 2020–2024</span>');
     bullet('Operated automated machinery · zero lost-time incidents over 4 years');
@@ -2000,18 +2000,20 @@ END:VCARD
     bullet('OPNsense 26.1 · 5 VLANs · Suricata IDS · WireGuard VPN');
     bullet('15+ Docker services · Prometheus + Grafana + Loki + Vector');
     bullet('Docker Compose · git-versioned · Synology NFS backups');
+    bullet('Terraform-managed Proxmox VMs · Ansible configuration · GitHub Actions checks');
     bullet('agente-ligação: AI phone automation (FastAPI + Whisper + LLM + TTS)');
 
     section('SKILLS');
     field('cloud',      'AWS · Lambda · RDS · S3 · IAM · Route 53', 'out-exec');
-    field('automation', 'Bash · GitHub Actions · AI-assisted development (Python logic + Claude)');
+    field('automation', 'Terraform · Ansible · Bash · GitHub Actions · AI-assisted development (Python logic + Claude)');
     field('containers', 'Docker · Docker Compose · Nginx');
     field('networking', 'OPNsense · pfSense · Cisco/HP · WireGuard · Suricata');
     field('monitoring', 'Prometheus · Grafana · Loki · Vector');
     field('os',         'Linux (Debian/Ubuntu) · Windows Server · AD · ESXi');
 
     section('CERTIFICATIONS');
-    appendHTML('  <span class="out-dim">○</span> <span class="out-file">AWS Solutions Architect — Associate</span>  <span class="out-dim">SAA-C03 · in progress (60%)</span>');
+    appendHTML('  <span class="out-exec">✓</span> <span class="out-file">AWS Certified Solutions Architect – Associate (SAA-C03)</span>');
+    appendHTML('  <span class="out-exec">✓</span> <span class="out-file">HashiCorp Certified: Terraform Associate (004)</span>');
 
     section('EDUCATION');
     bullet('B.Eng. Electrical Engineering · UNIP · São Paulo · 2018');
@@ -2032,9 +2034,9 @@ END:VCARD
   function cmdCertifications() {
     header('CERTIFICATIONS &amp; COURSES', 'verified credentials and completed training');
 
-    section('IN PROGRESS · exam not yet taken');
-    appendHTML('  <span class="out-exec">[●]</span> <span class="out-file">AWS Solutions Architect — Associate</span>');
-    appendHTML('      <span class="out-dim">SAA-C03 · Amazon Web Services · studying (60%)</span>');
+    section('CERTIFICATIONS');
+    appendHTML('  <span class="out-exec">[✓]</span> <span class="out-file">AWS Certified Solutions Architect – Associate (SAA-C03)</span>');
+    appendHTML('  <span class="out-exec">[✓]</span> <span class="out-file">HashiCorp Certified: Terraform Associate (004)</span>');
     appendBlank();
 
     section('COURSES · completed, no certification exam');
@@ -2068,7 +2070,7 @@ END:VCARD
 
     section('CLOUD ☁');
     field('provider',     'AWS', 'out-exec');
-    field('certified',    'SAA-C03 in progress (60%)', 'out-dim');
+    field('certified',    'AWS Solutions Architect Associate and Terraform Associate certified', 'out-dim');
     field('compute',      'EC2 · Lambda · Auto Scaling');
     field('storage',      'S3 · EBS · EFS · Glacier');
     field('networking',   'VPC · Route 53 · Security Groups · ELB');
@@ -2394,7 +2396,7 @@ END:VCARD
       { n:8,  host:'avance_corp_2020-2024',       ms:[4521,4488,4602], tags:'[factory floor · zero incidents · 4y]', col:'out-file' },
       { n:9,  host:'homelab_2022',                ms:[2150,2089,2204], tags:'[OPNsense · Docker · 15+ services]', col:'out-exec' },
       { n:10, host:'brexa_team_leader_2024',      ms:[1247,1198,1284], tags:'[multilingual ops · shifts]',  col:'out-file' },
-      { n:11, host:'aws_saa_c03_in_progress',      ms:[612,597,604], tags:'[studying · 60%]',               col:'out-dim' },
+      { n:11, host:'terraform_associate_004',      ms:[612,597,604], tags:'[certified]',                  col:'out-exec' },
       { n:13, host:'agente-ligacao_2026',         ms:[321,308,317], tags:'[FastAPI · AI · Japanese TTS]',  col:'out-accent' },
       { n:14, host:'rochaOS_portfolio_2026',      ms:[42,38,41],   tags:'[you are here ●]',                col:'out-accent' },
       { n:15, host:'next_role_eu_relocation',     ms:null,          tags:'[* * * pending...]',              col:'out-warn' },
@@ -3282,8 +3284,6 @@ END:VCARD
     }
     const commits = [
       ['7d3a8c2', '2026-04', 'feat(career): launch rochaOS portfolio · pivot back to cloud'],
-      ['a91f2e4', '2026-03', 'study(aws): SAA-C03 in progress · 60% complete'],
-      ['c5b7d18', '2026-02', 'cert(aws): pass SAA-C03 Solutions Architect Associate'],
       ['e84290f', '2026-01', 'feat(homelab): launch agente-ligacao · AI phone automation'],
       ['9a3c4b1', '2024-05', 'promo: production team leader at brexa · multilingual ops'],
       ['2f7e6d9', '2023-Q3', 'feat(homelab): wireguard · cloudflare DDNS · suricata IDS'],
@@ -3323,7 +3323,7 @@ END:VCARD
     appendBlank();
     appendHTML('  <span class="out-info">quick facts:</span>');
     appendHTML('    <span class="out-dim">·</span> 17 yrs technical · 6 yrs sysadmin');
-    appendHTML('    <span class="out-dim">·</span> AWS SAA-C03 in progress (60% complete)');
+    appendHTML('    <span class="out-dim">·</span> AWS Solutions Architect Associate and Terraform Associate certified');
     appendHTML('    <span class="out-dim">·</span> currently in <span class="out-warn">Japan</span> · open to <span class="out-exec">EU/Germany relocate</span>');
     appendHTML('    <span class="out-dim">·</span> remote-friendly · JST flexible for EU/US');
     appendHTML('    <span class="out-dim">·</span> notice period: ~30 days');
@@ -4013,7 +4013,7 @@ END:VCARD
     [40,   ``],
     [80,   `<span class="b-tag">[BIOS]</span> <span class="b-bright">POST...</span>`],
     [180,  `<span class="b-tag">[BIOS]</span> CPU0: <span class="b-bright">AWS Solutions Architect</span> <span class="b-dim">(SAA-C03)</span>                <span class="b-bracket-l">[</span> <span class="b-ok">OK</span> <span class="b-bracket-r">]</span>`],
-    [80,   `<span class="b-tag">[BIOS]</span> CPU1: <span class="b-bright">AWS SAA-C03</span> <span class="b-dim">(in progress)</span>                        <span class="b-bracket-l">[</span> <span class="b-warn">..</span> <span class="b-bracket-r">]</span>`],
+    [80,   `<span class="b-tag">[BIOS]</span> CPU1: <span class="b-bright">Terraform Associate</span> <span class="b-dim">(004)</span>                   <span class="b-bracket-l">[</span> <span class="b-ok">OK</span> <span class="b-bracket-r">]</span>`],
     [60,   `<span class="b-tag">[BIOS]</span> Memory: <span class="b-bright">6+ years sysadmin</span> <span class="b-dim">· 17+ years technical</span>          <span class="b-bracket-l">[</span> <span class="b-ok">OK</span> <span class="b-bracket-r">]</span>`],
     [60,   `<span class="b-tag">[BIOS]</span> Boot device: <span class="b-bright">/dev/career0</span> detected                       <span class="b-bracket-l">[</span> <span class="b-ok">OK</span> <span class="b-bracket-r">]</span>`],
     [60,   `<span class="b-tag">[BIOS]</span> Locale chips: <span class="b-bright">pt_BR · en_US · ja_JP</span>                       <span class="b-bracket-l">[</span> <span class="b-ok">OK</span> <span class="b-bracket-r">]</span>`],
